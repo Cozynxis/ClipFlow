@@ -1,4 +1,4 @@
-import {setupSounds} from './sounds.mjs';
+import {setupSounds} from './sounds.mjs?v=131';
 const $=id=>document.getElementById(id), canvas=$('preview'), ctx=canvas.getContext('2d');
 const assets=new Map(), clips=[], past=[], future=[];let selected=null,t=0,playing=false,last=0,zoom=60,recording=false;
 const uid=()=>crypto.randomUUID(), duration=()=>Math.max(0,...clips.map(c=>c.start+c.length));
