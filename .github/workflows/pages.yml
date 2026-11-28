@@ -20,9 +20,10 @@ jobs:
           node-version: '22'
       - name: Validate and package
         run: |
-          node --check editor.js
+          node --input-type=module --check < editor.js
+          node --check sounds.mjs
           mkdir -p dist
-          cp index.html style.css editor.js dist/
+          cp index.html style.css editor.js sounds.mjs dist/
           touch dist/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
